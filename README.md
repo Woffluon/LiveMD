@@ -166,7 +166,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 <div align="center">
-  <p>Made with ❤️ by the LiveMD team</p>
   <p>
     <a href="https://github.com/Woffluon/LiveMD">⭐ Star us on GitHub</a> ·
     <a href="https://github.com/Woffluon/LiveMD/issues">🐛 Report Bug</a> ·
